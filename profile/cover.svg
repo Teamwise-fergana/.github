@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title">
+<title id="title">Teamwise Fergana</title>
+<defs><linearGradient id="bg"><stop stop-color="#081a31"/><stop offset="1" stop-color="#103a4a"/></linearGradient></defs>
+<rect width="1200" height="250" rx="24" fill="url(#bg)"/>
+<g transform="translate(55 78)">
+<rect width="93" height="93" rx="25" fill="#65eed1"/>
+<path d="M18 29H75M46.5 30V71" fill="none" stroke="#0b253b" stroke-width="10" stroke-linecap="round"/>
+<path d="M26 48V57M67 48V57" stroke="#0b253b" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g font-family="Arial,DejaVu Sans,sans-serif"><text x="180" y="125" fill="#f8fbff" font-size="66" font-weight="700" letter-spacing="-2">Teamwise</text>
+<text x="184" y="170" fill="#65eed1" font-size="24" font-weight="700" letter-spacing="9">FERGANA</text></g>
+<path d="M612 118.2V131.8" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M623 118.2V131.8" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M634 117.3V132.7" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M645 109.1V140.9" stroke="#9cbefe" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M656 97.2V152.8" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M667 95.6V154.4" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M678 93.0V157.0" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M689 77.3V172.7" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M700 77.8V172.2" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M711 96.7V153.3" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M722 103.7V146.3" stroke="#9cbefe" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M733 102.0V148.0" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M744 104.0V146.0" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M755 106.8V143.2" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M766 97.4V152.6" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M777 74.5V175.5" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M788 66.5V183.5" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M799 72.4V177.6" stroke="#9cbefe" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M810 51.8V198.2" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M821 29.0V221.0" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M832 49.6V200.4" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M843 72.5V177.5" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M854 67.2V182.8" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M865 71.3V178.7" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M876 91.5V158.5" stroke="#9cbefe" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M887 98.4V151.6" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M898 84.7V165.3" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M909 73.0V177.0" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M920 80.7V169.3" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M931 80.0V170.0" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M942 66.9V183.1" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M953 77.2V172.8" stroke="#9cbefe" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M964 97.4V152.6" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M975 98.5V151.5" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M986 85.8V164.2" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M997 79.0V171.0" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1008 79.8V170.2" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1019 55.8V194.2" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1030 22.5V227.5" stroke="#9cbefe" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1041 35.4V214.6" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1052 59.3V190.7" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1063 51.0V199.0" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1074 56.3V193.7" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1085 86.5V163.5" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1096 102.0V148.0" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1107 99.6V150.4" stroke="#9cbefe" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1118 96.8V153.2" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1129 101.4V148.6" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1140 101.8V148.2" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1151 96.8V153.2" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1162 104.5V145.5" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1173 115.6V134.4" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1184 118.5V131.5" stroke="#9cbefe" stroke-width="5.7" stroke-linecap="round"/>
+<path d="M1195 118.3V131.7" stroke="#59e1cf" stroke-width="5.7" stroke-linecap="round"/>
+</svg>
